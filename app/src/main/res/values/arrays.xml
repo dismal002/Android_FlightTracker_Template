@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="distance_units_entries">
+        <item>Automatic</item>
+        <item>Kilometers</item>
+        <item>Miles</item>
+    </string-array>
+    <string-array name="distance_units_values">
+        <item>automatic</item>
+        <item>kilometers</item>
+        <item>miles</item>
+    </string-array>
+</resources>

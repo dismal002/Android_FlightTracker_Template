@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.FlightTracker.SearchBar" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">380dp</item>
+    </style>
+</resources>

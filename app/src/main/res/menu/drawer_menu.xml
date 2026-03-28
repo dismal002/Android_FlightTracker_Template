@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_your_places"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Your places" />
+        <item
+            android:id="@+id/nav_traffic"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Traffic" />
+        <item
+            android:id="@+id/nav_transit"
+            android:icon="@android:drawable/ic_menu_directions"
+            android:title="Public transit" />
+        <item
+            android:id="@+id/nav_bicycling"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Bicycling" />
+        <item
+            android:id="@+id/nav_satellite"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="Satellite" />
+        <item
+            android:id="@+id/nav_terrain"
+            android:icon="@android:drawable/ic_menu_always_landscape_portrait"
+            android:title="Terrain" />
+        <item
+            android:id="@+id/nav_google_earth"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Google Earth" />
+    </group>
+    
+    <item android:title="">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:title="Settings" />
+            <item
+                android:id="@+id/nav_help"
+                android:title="Help" />
+            <item
+                android:id="@+id/nav_feedback"
+                android:title="Send feedback" />
+        </menu>
+    </item>
+</menu>

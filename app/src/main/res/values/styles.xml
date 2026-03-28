@@ -1,0 +1,32 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FlightTracker" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#4285F4</item>
+        <item name="colorPrimaryVariant">#3367D6</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#0F9D58</item>
+        <item name="colorSecondaryVariant">#0B8043</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <style name="Widget.FlightTracker.SearchBar" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">match_parent</item>
+    </style>
+
+    <style name="WidgetCard">
+        <item name="android:background">@android:color/white</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="WidgetSmallText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#5F6368</item>
+    </style>
+
+    <style name="WidgetLargeText">
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">#202124</item>
+    </style>
+</resources>

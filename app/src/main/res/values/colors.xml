@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="flight_status_on_time">#00E777</color>
+    <color name="flight_status_delayed">#FF1547</color>
+    <color name="card_separator">#e5e5e5</color>
+</resources>

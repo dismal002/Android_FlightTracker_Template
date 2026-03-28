@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <Preference
+        app:key="google_location_settings"
+        app:title="Google location settings" />
+
+    <Preference
+        app:key="location_accuracy_tips"
+        app:title="Location accuracy tips" />
+
+    <ListPreference
+        app:key="distance_units"
+        app:title="Distance units"
+        app:summary="Automatic"
+        app:entries="@array/distance_units_entries"
+        app:entryValues="@array/distance_units_values"
+        app:defaultValue="automatic" />
+
+    <Preference
+        app:key="navigation_settings"
+        app:title="Navigation settings" />
+
+    <CheckBoxPreference
+        app:key="shake_to_send_feedback"
+        app:title="Shake to send feedback"
+        app:defaultValue="true" />
+
+    <Preference
+        app:key="about_terms_privacy"
+        app:title="About, terms &amp; privacy" />
+
+    <Preference
+        app:key="sign_in"
+        app:title="Sign in" />
+
+</PreferenceScreen>

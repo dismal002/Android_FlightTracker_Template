@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:stretchColumns="*"
+    android:padding="8dp">
+
+    <!-- Header Row -->
+    <TableRow
+        android:background="#EEEEEE"
+        android:padding="8dp">
+        <TextView android:text="Operator" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="FLIGHT" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="STATUS" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="FROM" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="TO" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="AIRCRAFT" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="DEPARTURE" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+        <TextView android:text="ARRIVAL" android:textStyle="bold" android:textColor="#000" android:gravity="center" android:padding="4dp"/>
+    </TableRow>
+
+    <!-- Divider -->
+    <View android:layout_height="1dp" android:background="#CCCCCC"/>
+
+    <!-- Row 1: American Airlines -->
+    <TableRow
+        android:id="@+id/flight_row_1"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp">
+        <TextView android:text="American" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="AAL100" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="DELAYED" android:gravity="center" android:textColor="@android:color/white" android:background="@color/flight_status_delayed" android:padding="4dp" android:drawableStart="@drawable/ic_error_outline" android:drawablePadding="4dp"/>
+        <TextView android:text="JFK" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="LHR" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="B789" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="8:51 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="06:25 AM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+    </TableRow>
+
+    <View android:layout_height="1dp" android:background="#EEEEEE"/>
+
+    <!-- Row 2: STARLUX -->
+    <TableRow
+        android:id="@+id/flight_row_2"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp">
+        <TextView android:text="STARLUX" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="SJX333" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="ON TIME" android:gravity="center" android:textColor="@android:color/white" android:background="@color/flight_status_on_time" android:padding="4dp" android:drawableStart="@drawable/ic_schedule" android:drawablePadding="4dp"/>
+        <TextView android:text="TPE" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="KSFO" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="A359" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="01:25 AM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="09:06 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+    </TableRow>
+
+    <View android:layout_height="1dp" android:background="#EEEEEE"/>
+
+    <!-- Row 3: Delta -->
+    <TableRow
+        android:id="@+id/flight_row_3"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp">
+        <TextView android:text="Delta" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="DAL10" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="ON TIME" android:gravity="center" android:textColor="@android:color/white" android:background="@color/flight_status_on_time" android:padding="4dp" android:drawableStart="@drawable/ic_schedule" android:drawablePadding="4dp"/>
+        <TextView android:text="KMSP" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="LHR" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="A339" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="06:08 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="06:01 AM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+    </TableRow>
+
+    <View android:layout_height="1dp" android:background="#EEEEEE"/>
+
+    <!-- Row 4: Spirit -->
+    <TableRow
+        android:id="@+id/flight_row_4"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp">
+        <TextView android:text="Spirit" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="NKS1005" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="CANCELLED" android:gravity="center" android:textColor="@android:color/white" android:background="@color/flight_status_delayed" android:padding="4dp" android:drawableStart="@drawable/ic_error_outline" android:drawablePadding="4dp"/>
+        <TextView android:text="KDTW" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="KLAS" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="A321" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="07:17 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="8:30 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+    </TableRow>
+
+    <View android:layout_height="1dp" android:background="#EEEEEE"/>
+
+    <!-- Row 5: EVA Air -->
+    <TableRow
+        android:id="@+id/flight_row_5"
+        android:background="?android:attr/selectableItemBackground"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp">
+        <TextView android:text="EVA Air" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="EVA10" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="ON TIME" android:gravity="center" android:textColor="@android:color/white" android:background="@color/flight_status_on_time" android:padding="4dp" android:drawableStart="@drawable/ic_schedule" android:drawablePadding="4dp"/>
+        <TextView android:text="TPE" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="CYVR" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="B77W" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="12:16 AM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+        <TextView android:text="07:27 PM" android:gravity="center" android:textColor="#333" android:padding="4dp"/>
+    </TableRow>
+
+</TableLayout>
